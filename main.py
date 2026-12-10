@@ -7,10 +7,9 @@ import sys
 def story() -> str:
     # One sentence, one deploy, zero backups: the whole entry.
     return (
-        "On Friday night I deployed straight to production, "
-        "the database had no backup, and the only thing scarier "
-        "than the error log was the silence in the team chat after "
-        "I typed 'I think I deleted prod'."
+        "Friday 4:55pm: I deployed to prod with no backup, and the silence "
+        "in the team chat after 'I think I deleted the 4,312 payroll records' "
+        "was scarier than the error log."
     )
 
 
